@@ -18,8 +18,6 @@ jobs:
           port: ${{ secrets.PUPPET_PORT }}
           password: ${{ secrets.SSH_PASSWORD }}
           script: |
-            ENVIRONMENT=${GITHUB_REF##*/}
-
-            echo "Deploying Puppet environment: $ENVIRONMENT"
-
-            r10k deploy environment $ENVIRONMENT -p
+              ENVIRONMENT=${GITHUB_REF##*/}
+              echo "Deploying Puppet environment: $ENVIRONMENT"
+              r10k deploy environment $ENVIRONMENT -p
