@@ -1,10 +1,10 @@
 name: Deploy Puppet Environment to Puppet Server
 on:
- push:
-  branches:
-   - production
-   - development
-   - stage
+  push:
+    branches:
+      - production
+      - development
+      - stage
 
 jobs:
   r10k-deploy:
