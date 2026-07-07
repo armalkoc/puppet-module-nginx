@@ -16,7 +16,7 @@ jobs:
           host: ${{ secrets.PUPPET_SERVER }}
           username: ${{ secrets.PUPPET_USER }}
           port: ${{ secrets.PUPPET_PORT }}
-          password: ${{ secrets.PUPPET_PASSWORD }}
+          password: ${{ secrets.SSH_PASSWORD }}
           script: |
             ENVIRONMENT=${GITHUB_REF##*/}
 
