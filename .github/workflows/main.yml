@@ -13,10 +13,10 @@ jobs:
       - name: Deploy nginx module Environment
         uses: appleboy/ssh-action@v1.2.5
         with:
-          host: {{ secrets.PUPPET_SERVER }}
-          username: {{ secrets.PUPPET_USER }}
-          port: {{ secrets.PUPPET_PORT }}
-          password: {{ secrets.PUPPET_PASSWORD }}
+          host: ${{ secrets.PUPPET_SERVER }}
+          username: ${{ secrets.PUPPET_USER }}
+          port: ${{ secrets.PUPPET_PORT }}
+          password: ${{ secrets.PUPPET_PASSWORD }}
           script: |
             ENVIRONMENT=${GITHUB_REF##*/}
 
